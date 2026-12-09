@@ -1,4 +1,4 @@
-SpecimenVault vault = new SpecimenVault();
+SpecimenVault vault = new();
 
 vault.Add("Glass Fern");
 vault.Add("Blue Spore");

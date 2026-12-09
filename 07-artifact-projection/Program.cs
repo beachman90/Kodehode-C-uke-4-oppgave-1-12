@@ -8,5 +8,21 @@ List<Artifact> artifacts = new List<Artifact>
     new Artifact("Cold Lens", "Europa", 28)
 };
 
+var names = artifacts.Select(a => a.Name);
+foreach (string name in names)
+{
+    System.Console.WriteLine(name);
+}
 
-// TODO: Bruk Select til tre ulike projeksjoner.
+var risks = artifacts.Select(a => a.Risk);
+foreach (int risk in risks)
+{
+    System.Console.WriteLine(risk);
+}
+
+var labels = artifacts.Select(a => $"{a.Name} ({a.Origin})");
+
+foreach (string label in labels)
+{
+    System.Console.WriteLine(label);
+}

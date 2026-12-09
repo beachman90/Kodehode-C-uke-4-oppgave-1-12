@@ -1,20 +1,22 @@
 public class SpecimenVault
 {
-    private List<string> specimens = new List<string>();
+    private List<string> specimens = new();
 
     public void Add(string specimen)
     {
-        // TODO
+        specimens.Add(specimen);
     }
 
     public bool Remove(string specimen)
     {
-        // TODO
-        return false;
+        return specimens.Remove(specimen);
     }
 
     public void PrintAll()
     {
-        // TODO
+        foreach (string specimen in specimens)
+        {
+            System.Console.WriteLine(specimen);
+        }
     }
 }

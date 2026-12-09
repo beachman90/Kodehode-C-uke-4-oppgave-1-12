@@ -5,7 +5,8 @@ archive.Add("A-3");
 
 List<string> outsideList = archive.GetEntries();
 
-// TODO del A: Clear outsideList og observer archive.Count.
-// TODO del B: Fiks GetEntries(), og prøv eksperimentet på nytt.
+System.Console.WriteLine($"Before clear: {archive.Count}");
 
-Console.WriteLine($"Archive count: {archive.Count}");
+outsideList.Clear();
+
+System.Console.WriteLine($"After clear: {archive.Count}");

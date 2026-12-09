@@ -1,6 +1,6 @@
 public class DroneVault
 {
-    private List<Drone> drones = new List<Drone>();
+    private List<Drone> drones = new();
     public int Count => drones.Count;
 
     public void Add(Drone drone)
@@ -10,8 +10,7 @@ public class DroneVault
 
     public List<Drone> GetDrones()
     {
-        // TODO: Returner en ny List<Drone> som inneholder samme objekter.
-        return new List<Drone>();
+        return new(drones);
     }
 
     public void PrintAll()
